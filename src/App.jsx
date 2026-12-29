@@ -2,6 +2,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { useEffect, useRef, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
 import Hero from './components/Hero/Hero';
+import SeamMist from './components/SeamMist/SeamMist';
 import About from './components/About/About';
 import Members from './components/Members/Members';
 import Gallery from './components/Gallery/Gallery';
@@ -10,7 +11,6 @@ import Timeline from './components/Timeline/Timeline';
 import TreasureRitual from './components/TreasureRitual/TreasureRitual';
 import Contact from './components/Contact/Contact';
 import Footer from './components/Footer/Footer';
-import MobileMenu from './components/MobileMenu/MobileMenu';
 import MemberDetail from './pages/MemberDetail';
 import Legends from './pages/Legends';
 import Treasure from './pages/Treasure';
@@ -24,8 +24,8 @@ function HomePage() {
 
   return (
     <div className="app">
-      <MobileMenu />
       <Hero />
+      <SeamMist />
       <About />
       <Members />
       <Gallery />

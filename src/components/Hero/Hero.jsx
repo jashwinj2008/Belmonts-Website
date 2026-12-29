@@ -464,21 +464,6 @@ export default function Hero() {
             </a>
           ))}
         </nav>
-
-        <span className="hero-nav-accent" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
-            <path
-              d="M12 3L21 12L12 21L3 12L12 3Z"
-              stroke="currentColor"
-              strokeWidth="1.2"
-            />
-            <path
-              d="M12 8.5L15.5 12L12 15.5L8.5 12L12 8.5Z"
-              fill="currentColor"
-              fillOpacity="0.45"
-            />
-          </svg>
-        </span>
       </header>
 
       <div className="hero-content-wrap">
